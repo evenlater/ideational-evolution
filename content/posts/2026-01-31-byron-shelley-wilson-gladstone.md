@@ -15,7 +15,7 @@ sources: []
 original_url: https://ideationalevolution.blogspot.com/2026/01/an-aside-byron-and-shelleys-influence.html
 ---
 
-My last piece, [on Benjamin Disraeli’s novel](https://ideationalevolution.blogspot.com/2026/01/turning-tory-disraeli-domesticates.html) _[Venetia](https://ideationalevolution.blogspot.com/2026/01/turning-tory-disraeli-domesticates.html)_, led me to look into Woodrow Wilson and William Gladstone’s thoughts on the Romantic poets Lord Byron and Percy Bysshe Shelley, the subject of that novel. The result inspired a few thoughts on why Disraeli felt the need to “domesticate” Byron and Shelley, as I argued in that essay that he does: A notion of genius which frightened the Victorians but to which Wilson and Gladstone appear to have personally related. 
+My last piece, [on Benjamin Disraeli’s novel](https://ideationalevolution.com/posts/2026-01-27-review-venetia/)[ ](https://ideationalevolution.com/posts/2026-01-27-review-venetia/)[_Venetia_](https://ideationalevolution.com/posts/2026-01-27-review-venetia/), led me to look into Woodrow Wilson and William Gladstone’s thoughts on the Romantic poets Lord Byron and Percy Bysshe Shelley, the subject of that novel. The result inspired a few thoughts on why Disraeli felt the need to “domesticate” Byron and Shelley, as I argued in that essay that he does: A notion of genius which frightened the Victorians but to which Wilson and Gladstone appear to have personally related. 
 
 This aside makes the case that by the late 19th century, Romantic genius had been reconceived as emotional instability, and that Wilson and arguably even Gladstone (neither one of whom one would expect to see themselves in the Romantics) absorbed this concept as a way of understanding themselves.
 
