@@ -15,7 +15,7 @@ sources: []
 original_url: https://ideationalevolution.blogspot.com/2026/01/an-aside-byron-and-shelleys-influence.html
 ---
 
-My last Ideational Evolution essay, on Benjamin Disraeli’s novel Venetia, led me to look into what the other major figures on this blog, Woodrow Wilson and William Gladstone, had to say about the Romantic poets Lord Byron and Percy Bysshe Shelley, the subjects of that novel. The result inspired a few thoughts on why Disraeli felt the need to “adulterate” Byron and Shelley, as I argued in that essay. He was motivated by a notion of genius which frightened the Victorians, with which Wilson and arguably Gladstone appear to have identified.
+My last essay, on Benjamin Disraeli’s novel Venetia, led me to look into what the other major figures on this blog, Woodrow Wilson and William Gladstone, had to say about the Romantic poets Lord Byron and Percy Bysshe Shelley, the subjects of that novel. The result inspired a few thoughts on why Disraeli felt the need to “adulterate” Byron and Shelley, as I argued in that essay. He was motivated by a notion of genius which frightened the Victorians, with which Wilson and arguably Gladstone appear to have identified.
 
 This aside makes the case that by the late 19th century, Romantic genius had been reconceived as emotional instability, and that Wilson and even Gladstone (neither one of whom one would expect to see themselves in the Romantics) absorbed this concept as a way of understanding themselves.
 
