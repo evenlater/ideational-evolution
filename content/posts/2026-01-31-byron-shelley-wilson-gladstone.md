@@ -15,7 +15,7 @@ sources: []
 original_url: https://ideationalevolution.blogspot.com/2026/01/an-aside-byron-and-shelleys-influence.html
 ---
 
-My last essay, on Benjamin Disraeli’s novel Venetia, led me to look into what the other major figures on this blog, Woodrow Wilson and William Gladstone, had to say about the Romantic poets Lord Byron and Percy Bysshe Shelley, the subjects of that novel. The result inspired a few thoughts on why Disraeli felt the need to “adulterate” Byron and Shelley, as I argued in that essay. He was motivated by a notion of genius which frightened the Victorians, with which Wilson and arguably Gladstone appear to have identified.
+My last essay, [on Benjamin Disraeli’s novel _Venetia_](https://ideationalevolution.com/posts/2026-01-27-review-venetia/), led me to look into what the other major figures on this blog, Woodrow Wilson and William Gladstone, had to say about the Romantic poets Lord Byron and Percy Bysshe Shelley, the subjects of that novel. The result inspired a few thoughts on why Disraeli felt the need to “adulterate” Byron and Shelley, as I argued in that essay. He was motivated by a notion of genius which frightened the Victorians, with which Wilson and arguably Gladstone appear to have identified.
 
 This aside makes the case that by the late 19th century, Romantic genius had been reconceived as emotional instability, and that Wilson and even Gladstone (neither one of whom one would expect to see themselves in the Romantics) absorbed this concept as a way of understanding themselves.
 
@@ -51,13 +51,13 @@ Here is Wilson’s letter:
 
 **Genius and Wilson**
 
-This letter shows that the attitude about genius that inspired Venetia in 1837 was still going strong in 1884. Dino Franco Felluga in his 2005 book _The Perversity of Poetry_ argues that Lord Byron’s genius was attacked as disease in part as a way of putting down the threat of his radicalism politically.
+This letter shows that the attitude about genius that inspired _Venetia_ in 1837 was still going strong in 1884. Dino Franco Felluga in his 2005 book _The Perversity of Poetry_ argues that Lord Byron’s genius was attacked as disease in part as a way of putting down the threat of his radicalism politically.
 
 In _Touched With Fire: Manic-Depressive Illness and the Artistic Temperament_, Kay Redfield Jamison shows how Byron embraced the patholigization of genius himself (as Felluga argues he did):
 
 > “Lady Byron, who ultimately sued Byron for separation on the grounds that he was insane, wrote: ‘The day after my marriage he said, You were determined not to marry a man in whose family there was insanity? You have done very well indeed,’ or some ironical expression to that effect, followed by the information that his maternal grandfather had committed suicide, and a Cousin … had been mad, & set fire to a house.”
 
-While Byron may have found the image of “madness” helpful for his reputation as a poet, Disraeli knew his reputation as a politician was another matter. In my recent essay on Venetia I argued (following other scholars) that he wrote the novel in part to soften or domesticate the image of Byron and therefore improve his own chances of succeeding as a Tory in Parliament.
+While Byron may have found the image of “madness” helpful for his reputation as a poet, Disraeli knew his reputation as a politician was another matter. In my recent essay on _Venetia_ I argued (following other scholars) that he wrote the novel in part to soften or domesticate the image of Byron and therefore improve his own chances of succeeding as a Tory in Parliament.
 
 Wilson in this 1884 letter does not go so far as to argue that the genius is insane, but he comes close, arguing that the genius is impulsive. Wilson confesses he was unnerved by what Hamerton had to say about “marriage as affecting the intellectual life.” “I was oppressed by all the possibilities of mistake, somewhat terrified by the impossibility of any provident provision against danger,” Wilson writes. “I knew the strength of my own impulses--the power of love that was in me, the ruling power of my nature--and I realized that mistake was ruin, happy choice, salvation. Everything depended on the selection I should be allowed to make.”
 
