@@ -1,0 +1,24 @@
+{{- /* The image a post shows on the homepage hero and on the square
+   post cards (homepage grid + Archive). Returns a dict:
+     src       image path, or "" if the post has no image at all
+     position  CSS object-position / background-position
+     fit       "contain" or "" (cropped)
+   If the post sets homeImage, that image and its own homeImageFit /
+   homeImagePosition are used. Otherwise it falls back to the regular
+   cover image (heroimage.html) and imagePosition, exactly as before.
+   imageFit is deliberately NOT inherited: the hero has always cropped,
+   and inheriting it would change how existing "contain" posts look on
+   the homepage. The article page, prev/next previews and social cards
+   keep using the regular cover image. */ -}}
+{{- $src := "" -}}
+{{- $pos := "" -}}
+{{- $fit := "" -}}
+{{- with .Params.homeImage -}}
+  {{- $src = . -}}
+  {{- $pos = $.Params.homeImagePosition -}}
+  {{- $fit = $.Params.homeImageFit -}}
+{{- else -}}
+  {{- $src = partial "heroimage.html" . -}}
+  {{- $pos = .Params.imagePosition -}}
+{{- end -}}
+{{- return dict "src" $src "position" (default "center" $pos) "fit" (default "" $fit) -}}

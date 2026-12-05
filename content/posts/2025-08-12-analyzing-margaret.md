@@ -4,7 +4,7 @@ subtitle: "No one has written almost anything about this short story by a future
 date: 2025-08-12
 draft: false
 imageFit: "contain"
-imagePosition: "Top"
+imagePosition: "top"
 original_url: "https://ideationalevolution.blogspot.com/2025/08/analyzing-margaret-almost-lost-short.html"
 tags:
   - Wilson
