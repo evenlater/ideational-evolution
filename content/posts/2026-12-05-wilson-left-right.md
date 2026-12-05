@@ -16,7 +16,12 @@ homeImage: /img/woodrow-wilson-original.png
 homeImageFit: ''
 homeImagePosition: ''
 imageCredit: Photo courtesy the National Archive. Public domain. Composite by Septimus Carr, without AI.
-sources: []
+sources:
+  - bragdon-henry-wilkinson-woodrow-wilson-the-academic-years
+  - cooper-john-milton-jr.-ed-reconsidering-woodrow-wilson
+  - kolko-gabriel-the-triumph-of-conservatism
+  - cooper-john-milton-jr-woodrow-wilson-a-biography
+  - cox-christopher-woodrow-wilson-the-light-withdrawn
 homePosition: Center
 ---
 
