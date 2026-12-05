@@ -6,7 +6,7 @@
 {{- $image := $home.src -}}
 <article class="post-card{{ if $image }} has-image{{ end }}">
   {{ with $image }}
-  <div class="pc-img{{ if eq $home.fit "contain" }} contain{{ end }}" style="background-image: url('{{ . | relURL }}'); background-position: {{ $home.position }};"></div>
+  <div class="pc-img{{ if and $home.home (eq $home.fit "contain") }} contain{{ end }}" style="--img: url('{{ . | relURL }}'); --pos: {{ $home.position }};{{ with $home.home }} --img-home: url('{{ . | relURL }}'); --pos-home: {{ $home.homePos }};{{ end }}"></div>
   {{ end }}
   <div class="pc-text">
     <p class="card-tag">{{ with .Params.tags }}{{ index . 0 }}{{ end }} · {{ .Date.Format "January 2006" }}</p>
