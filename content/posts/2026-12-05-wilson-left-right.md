@@ -19,9 +19,15 @@ imageCredit: Photo courtesy the National Archive. Public domain. Composite by Se
 sources:
   - bragdon-henry-wilkinson-woodrow-wilson-the-academic-years
   - cooper-john-milton-jr.-ed-reconsidering-woodrow-wilson
-  - kolko-gabriel-the-triumph-of-conservatism
   - cooper-john-milton-jr-woodrow-wilson-a-biography
   - cox-christopher-woodrow-wilson-the-light-withdrawn
+  - durant-daily-democrat-champ-clark-dies
+  - ely-richard-ground-under-our-feet-an-autobiography
+  - kolko-gabriel-the-triumph-of-conservatism
+  - thorsen-niels-aage-the-political-thought-of-woodrow-wilson-1875-1910
+  - tumulty-joseph-woodrow-wilson-as-i-know-him
+  - wilson-woodrow-a-literary-politician-the-atlantic-monthly
+  - wilson-woodrow-the-new-freedom
 homePosition: Center
 ---
 
