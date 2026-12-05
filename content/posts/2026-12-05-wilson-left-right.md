@@ -11,7 +11,7 @@ lede: |-
 image: /img/woodrow-vs-woodrow.png
 imageFit: contain
 imagePosition: ''
-homeImage: ''
+homeImage: /img/woodrow-vs-woodrow.png
 homeImageFit: ''
 homeImagePosition: ''
 imageCredit: ''
