@@ -1,7 +1,7 @@
 ---
 title: "Placeholder"
 subtitle: "Placeholder"
-date: 1000-12-05
+date: 2026-12-05
 draft: false
 image: "/img/woodrow-vs-woodrow.png"
 imageFit: "contain"
