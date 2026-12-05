@@ -11,7 +11,7 @@ lede: |-
 image: /img/woodrow-vs-woodrow.png
 imageFit: contain
 imagePosition: ''
-homeImage: /img/woodrow-wilson-original.png
+homeImage: ''
 homeImageFit: ''
 homeImagePosition: ''
 imageCredit: ''
