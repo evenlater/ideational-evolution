@@ -19,15 +19,24 @@ imageCredit: Photo courtesy the National Archive. Public domain. Composite by Se
 sources:
   - bragdon-henry-wilkinson-woodrow-wilson-the-academic-years
   - cooper-john-milton-jr.-ed-reconsidering-woodrow-wilson
+  - cooper-john-milton-jr-the-warrior-and-the-priest-woodrow-wilson-and-theodore-roosevelt
   - cooper-john-milton-jr-woodrow-wilson-a-biography
   - cox-christopher-woodrow-wilson-the-light-withdrawn
   - durant-daily-democrat-champ-clark-dies
   - ely-richard-ground-under-our-feet-an-autobiography
   - kolko-gabriel-the-triumph-of-conservatism
+  - link-arthur-s.-ed-the-papers-of-woodrow-wilson
+  - link-arthur-s-wilson-the-new-freedom
+  - link-arthur-s-wilson-the-road-to-the-white-house
+  - pestritto-ronald-j-woodrow-wilson-and-the-roots-of-modern-liberalism
+  - sklar-martin-j-woodrow-wilson-and-the-political-economy-of-modern-united-states-liberalism
+  - thies-clifford-f.-and-pecquet-gary-m-the-shaping-of-a-future-president-s-thought-richard-t.-ely-and-woodrow-wilson-at-the-hopkins
   - thorsen-niels-aage-the-political-thought-of-woodrow-wilson-1875-1910
+  - throntveit-trygve-power-without-victory-woodrow-wilson-and-the-american-internationalist-experiment
   - tumulty-joseph-woodrow-wilson-as-i-know-him
   - wilson-woodrow-a-literary-politician-the-atlantic-monthly
   - wilson-woodrow-the-new-freedom
+  - zelikow-philip-the-road-less-traveled-the-secret-battle-to-end-the-great-war-1916-1917
 homePosition: Center
 ---
 
