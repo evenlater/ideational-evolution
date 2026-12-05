@@ -1,7 +1,7 @@
 ---
 title: The origin story of Woodrow Wilson's progressivism
 date: 2026-12-05
-draft: true
+draft: false
 tags:
   - Wilson
 subtitle: Wilson's political philosophy always left him room to change his position. And that he did, in April 1908.
