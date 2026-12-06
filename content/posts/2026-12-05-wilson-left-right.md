@@ -4,7 +4,7 @@ date: 2026-12-05
 draft: false
 tags:
   - Wilson
-subtitle: Wilson's political philosophy always left him room to change his position. And that he did, in April 1908.
+subtitle: Wilson’s political philosophy always left him room to change his position. And that he did, starting in April 1908. This pivot also helped change American liberalism.
 lede: |-
   “Wilson lectured in outlying towns to supplement his income. One day he gave a lecture at Towsontown, in which he spoke of socialists as being ‘long-haired and wild-eyed.’ When I met him the next day, I asked him, ‘Why did you refer to socialists as being ‘long-haired and wild-eyed’? I am no more a socialist than you are, but I’ve never seen one who followed your description.’ Wilson answered, ‘If you say such things you make people believe you are a conservative, and then you can go ahead and do progressive things.’”
 
