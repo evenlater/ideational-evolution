@@ -25,6 +25,7 @@ sources:
   - diamond-william-the-economic-thought-of-woodrow-wilson
   - ely-richard-ground-under-our-feet-an-autobiography
   - heckscher-august-woodrow-wilson
+  - hochschild-adam-american-midnight-the-great-war-a-violent-peace-and-democracy-s-forgotten-crisis
   - kolko-gabriel-the-triumph-of-conservatism
   - link-arthur-s.-ed-the-papers-of-woodrow-wilson
   - link-arthur-s-wilson-the-new-freedom
@@ -41,6 +42,7 @@ sources:
   - tumulty-joseph-woodrow-wilson-as-i-know-him
   - wilson-woodrow-a-literary-politician-the-atlantic-monthly
   - wilson-woodrow-the-new-freedom
+  - yellin-eric-s-racism-in-the-nation-s-service-government-workers-and-the-color-line-in-woodrow-wilson-s-america
   - zelikow-philip-the-road-less-traveled-the-secret-battle-to-end-the-great-war-1916-1917
   - zentner-scot-j-president-and-party-in-the-thought-of-woodrow-wilson
 homePosition: Center
