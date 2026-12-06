@@ -30,6 +30,7 @@ sources:
   - link-arthur-s-wilson-the-new-freedom
   - link-arthur-s-wilson-the-road-to-the-white-house
   - pestritto-ronald-j-woodrow-wilson-and-the-roots-of-modern-liberalism
+  - rosenblatt-helena-the-lost-history-of-liberalism
   - sklar-martin-j-woodrow-wilson-and-the-political-economy-of-modern-united-states-liberalism
   - stoppard-tom-arcadia
   - thies-clifford-f.-and-pecquet-gary-m-the-shaping-of-a-future-president-s-thought-richard-t.-ely-and-woodrow-wilson-at-the-hopkins
