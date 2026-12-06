@@ -13,7 +13,7 @@ image: /img/woodrow-vs-woodrow.png
 imageFit: contain
 imagePosition: ''
 homeImage: /img/woodrow-vs-woodrow.png
-homeImageFit: ''
+homeImageFit: contain
 homeImagePosition: right
 imageCredit: Photo courtesy the National Archive. Public domain. Composite by Septimus Carr, without AI.
 sources:
