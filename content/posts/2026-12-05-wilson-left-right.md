@@ -12,9 +12,9 @@ lede: |-
 image: /img/woodrow-vs-woodrow.png
 imageFit: contain
 imagePosition: ''
-homeImage: /img/woodrow-wilson-original.png
+homeImage: ''
 homeImageFit: ''
-homeImagePosition: ''
+homeImagePosition: right
 imageCredit: Photo courtesy the National Archive. Public domain. Composite by Septimus Carr, without AI.
 sources:
   - bragdon-henry-wilkinson-woodrow-wilson-the-academic-years
