@@ -64,7 +64,7 @@ The notion that Disraeli’s taking up what he perceived as Jewish interests wou
 
 In fact, Harvey, in his excellent introduction to the Routledge edition, follows Levine on his logic:
 
-> “_Alroy_ must be regarded as a seminal work in the evolution of Disraeli's political thought. The diary entry referring to this novel as an expression of his ideal ambition was written in the same year as his _Vindication of the English Constitution_ (1835). At this point Disraeli was considering a political career and this text reveals the importance to him of the overriding concept of tradition.”
+> “_Alroy_ must be regarded as a seminal work in the evolution of Disraeli's political thought. The diary entry referring to this novel as an expression of his ideal ambition was written in the same year as his ‘_Vindication of the English Constitution’_ (1835). At this point Disraeli was considering a political career and this text reveals the importance to him of the overriding concept of tradition.”
 
 For Jane Ridley, author of _Young Disraeli_, this argument for tradition signals that the novel is a specifically conservative book, an early and important definition of Disraeli’s conservatism. She points out that it put Disraeli at odds with his own father, with whom he almost always agreed, and about whom he always wrote admiringly. Isaac D’Israeli wrote a book at about the same time as _Alroy_ that argued Jews should assimilate into the broader culture.
 
