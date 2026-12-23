@@ -9,6 +9,11 @@ subtitle: 'Disraeli dreamed in 1833 of reviving Israel, before “Zionism” was
 lede: ''
 image: /img/IMG_3322.jpeg
 imageFit: contain
+imagePosition: ''
+homeImage: ''
+homeImageFit: ''
+homeImagePosition: ''
+imageCredit: ''
 sources: []
 original_url: https://ideationalevolution.blogspot.com/2025/10/review-disraelis-alroy-prefigures.html
 ---
@@ -21,7 +26,7 @@ Zionism did not yet exist as a political movement in 1833, but future British pr
 
 The “single man” Alroy has in mind to restore the nation of Israel in the 12th Century is himself. But did Disraeli have himself in mind in 1833? The modern state of Israel had not yet been born, and neither had Zionism, the movement to develop it. But the 28-year-old Disraeli, who said he conceived the idea for the novel when he was 22 and who started writing it in earnest while visiting Jerusalem and the Holy Lands in 1831, imagined in the book an adventure that we might now call Zionist. In _Alroy,_ Disraeli creates a Romantic Jewish messiah that embodied a desire on his part to see Jerusalem reclaimed for the Jews.
 
-I read the 2004 Routledge edition, which restores the original 1833 text and notes where it differs from later versions of the novel that were sanitized by Disraeli as he became a politician. That edition does not appear to have been reviewed before, which is a shame as it is the best way to experience _Alroy,_ with its extensive endnotes and its informative introduction by Geoffrey Harvey\*\*.\*\*
+I read the 2004 Routledge edition, which restores the original 1833 text and notes where it differs from later versions of the novel that were sanitized by Disraeli as he became a politician. That edition does not appear to have been reviewed before, which is a shame as it is the best way to experience _Alroy,_ with its extensive endnotes and its informative introduction by Geoffrey Harvey.
 
 ## What was Disraeli's "ideal ambition"?
 
@@ -55,7 +60,7 @@ Not everyone, however, found it plausible that Disraeli’s ideal ambition was w
 
 The notion that Disraeli’s taking up what he perceived as Jewish interests would constitute a “Jewish career” is offensive. But the notion that Disraeli could not possibly have had this as a goal drove some scholars to find another explanation for the phrase “ideal ambition.” Richard Levine agrees with Guedalla and then states an alternative theory:
 
-> “Is it not possible to read the author's ideal ambition in these terms as a commitment to traditional principles and to the Hebraic past? And, by Disraeli's own qualification, the Hebraic past must also include Christian tradition. Furthermore, the diary entry in which he mentioned the ideal ambition reflected in Alroy was written in the same year that saw the publication of his _Vindication of the English Constitution_ (1835). This is a Disraeli in his early thirties who is studiously engaged in a consideration of the past and who is also seriously intent on a political career. Yet he later looks back across the few years to _Alroy_ and perceives his ideal ambition mirrored there. The commitment to tradition which permeates the_Vindication_ might very well be part and parcel of Disraeli's reading of his ideal ambition in 1835.”
+> “Is it not possible to read the author's ideal ambition in these terms as a commitment to traditional principles and to the Hebraic past? And, by Disraeli's own qualification, the Hebraic past must also include Christian tradition. Furthermore, the diary entry in which he mentioned the ideal ambition reflected in Alroy was written in the same year that saw the publication of his _Vindication of the English Constitution_ (1835). This is a Disraeli in his early thirties who is studiously engaged in a consideration of the past and who is also seriously intent on a political career. Yet he later looks back across the few years to _Alroy_ and perceives his ideal ambition mirrored there. The commitment to tradition which permeates the_Vindication\_ might very well be part and parcel of Disraeli's reading of his ideal ambition in 1835.”
 
 In fact, Harvey, in his excellent introduction to the Routledge edition, follows Levine on his logic:
 
