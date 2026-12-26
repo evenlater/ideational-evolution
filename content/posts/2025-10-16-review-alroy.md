@@ -3,7 +3,6 @@ title: "Review: Disraeli's *Alroy* prefigures modern Zionism. Did he see himself
 date: 2025-10-16
 draft: false
 tags:
-  - Gladstone
   - Disraeli
 subtitle: 'Disraeli dreamed in 1833 of reviving Israel, before “Zionism” was a word: “A single day, a single man, and we might be a nation.” Did he hope to be that single man?'
 lede: ''
