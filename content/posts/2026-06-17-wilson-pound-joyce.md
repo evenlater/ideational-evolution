@@ -1,28 +1,33 @@
 ---
-title: "Woodrow Wilson, Ezra Pound and an homage to James Joyce's *Ulysses*"
-subtitle: "Ezra Pound ruminated on the relationship between literary writing and political writing. Having a Joyce sooner could have spared us a Wilson, he said."
+title: Woodrow Wilson, Ezra Pound and an homage to James Joyce's *Ulysses*
 date: 2026-06-17
-draft: false  
-image: "/img/wilson-pound-joyce.jpg"
+draft: false
 tags:
   - Wilson
-lede: |
- '“--- … Do you believe in your own theory?
-  --- No, Stephen said promptly.”
-  - James Joyce, Ulysses.'
-sources:
+subtitle: Ezra Pound ruminated on the relationship between literary writing and political writing. Having a Joyce sooner could have spared us a Wilson, he said.
+lede: |-
+  '“--- … Do you believe in your own theory?
+   --- No, Stephen said promptly.”
+   - James Joyce, Ulysses.'
+image: /img/wilson-pound-joyce.jpg
+imageFit: ''
+imagePosition: ''
+homeImage: ''
+homeImageFit: ''
+homeImagePosition: ''
+imageCredit: ''
+sources: []
 ---
+
 Urbane, to comfort them, the neophyte blogger purred:
 -- And we have, have we not, those priceless pages of Ezra Pound in The Dial from June 1922, reviewing the then-new novel Ulysses by James Joyce?  A great poet on a great brother poet.
-
-<!--more-->
 
 -- um, what? Am I not supposed to recognize that that opening mangles the first words of Joyce’s great episode “Scylla and Charybdis” from Ulysses, in an attempt to paraphrase it?
 -- No, I was hoping it would be painfully obvious.
 -- That’s a strange way to celebrate Bloomsday.
--- Meh, Bloomsday was yesterday. This is June 17 already. Back to my point. I am contemplating the words of Ezra Pound on Joyce in 1922, in which he suggests that having writers as precise with words as Joyce before Woodrow Wilson died in 1921 might have saved “America and Europe” from Wilson. In fact, he implies, from the writing of Wilson.
+-- Meh, Bloomsday was yesterday. This is June 17 already. Back to my point. I am contemplating the words of Ezra Pound on Joyce in 1922, in which he suggests that having writers as precise with words as Joyce before Woodrow Wilson left office in 1921 might have saved “America and Europe” from Wilson. In fact, he implies, from the writing of Wilson.
 -- From the writing of Wilson?'
--- Yes. “Far be it from me…” P'ound said, “to disparage the public utility of accurate language which can be attained only from literature, and which the succinct J. Caesar, or 'the lucid Macchiavelli, or the author of the Code Napoleon, or Thos. Jefferson, to cite a local example, would have in no ways despised.”
+-- Yes. “Far be it from me…” Pound said, “to disparage the public utility of accurate language which can be attained only from literature, and which the succinct J. Caesar, or 'the lucid Macchiavelli, or the author of the Code Napoleon, or Thos. Jefferson, to cite a local example, would have in no ways despised.”
 -- I see. He was talking about the writing of political leaders, and its impact.
 -- And he happens to be naming leaders who attempted literature in other genres than political writing, like Caesar who wrote poetry or Napoleon Bonaparte who wrote a novel. That’s a recurrent subject on this blog.
 -- Go on.
