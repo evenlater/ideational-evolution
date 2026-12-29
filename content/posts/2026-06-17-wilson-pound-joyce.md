@@ -78,5 +78,5 @@ Urbane, to comfort them, the neophyte blogger purred:
 -- So after he left office literature exploded. TS Elot’s The Waste Land and Virginia Woolf’s Jacob’s Room and of course Ulysses all appeared the year after he was gone.
 -- You’re getting the hang of this. Correlation equals causation.
 -- You gave up trying to sound like Joyce in the first paragraph, by the way.
--- Never really tried. Pound said it’s impossible to imitate Joyce. He wrote: “Ulysses is, presumably, as unrepeatable as Tristram Shandy; I mean you cannot duplicate it; you can't take it as a "model," as you could Bovary; but … it does add definitely to the international store of literary technique.”
--- So did Woodrow Wilson. For better or for worse.
+-- Never really tried. Pound said it’s impossible to imitate Joyce. He wrote: “_Ulysses_ is, presumably, as unrepeatable as _Tristram Shandy_; I mean you cannot duplicate it; you can't take it as a "model," as you could _Bovary_; but … it does add definitely to the international store of literary technique.”
+-- So did Woodrow Wilson. For good or ill.
