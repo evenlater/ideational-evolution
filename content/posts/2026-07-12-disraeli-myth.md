@@ -8,6 +8,11 @@ subtitle: The prime minister managed to write the single most influential novel 
 lede: ''
 image: /img/disraeli-myth.jpg
 imageFit: ''
+imagePosition: ''
+homeImage: ''
+homeImageFit: ''
+homeImagePosition: ''
+imageCredit: ''
 sources: []
 ---
 
@@ -17,7 +22,7 @@ Writing about Benjamin Disraeli as an American, as I do, can be lonely. The 19th
 
 That walk-on is mentioned by Emily Jones in the opening pages of her excellent new book The Disraeli Myth: The Making of a Conservative Tradition. But Jones cites it as evidence of Disraeli’s continued relevance and leaves out the point of the bit: Disraeli is passé. This is a lesson I also learned when I tried to sell my near mint copy of a scholarship-packed edition of Disraeli’s first novel Vivian Grey at a hip used bookstore in Chicago’s Wicker Park neighborhood. The bookstore employee offered me a quarter of its sticker price and explained, with a look of remorseful pity, “Not too many people are looking for Disraeli novels these days.” The last I knew, it was still there, marked $30, next to a copy of his novel Coningsby. A Reddit thread about 300 days ago, not by me, asked, “Why isn’t Benjamin Disraeli lionized anymore?” I, too, tried interesting the literary crowds on Reddit in the 200th anniversary of Vivian Grey and, while I received 8,000 views and several “upvotes” not one person commented on my post, unlike other posts of mine.   
 
-Jones’ book, however, makes a case that Disraeli’s influence has remained surprisingly important in British politics. If she’s right, and I think she is, then Disraeli’s 1845 Sybil, or the Two Nations, which is brilliant but politically vague and inert, is perhaps the single most influential novel of all time on politics.
+Jones’ book, however, makes a case that Disraeli’s influence has remained surprisingly important in British politics. If she’s right, and I think she is, then Disraeli’s 1845 Sybil, or the Two Nations, which is brilliant but politically vague and inert, is perhaps the single most influential novel of all time on British politics.
 
 Thus Jones’ book suggests indirectly that there is an enduring power in fiction that is largely unrecognized and ignored. Tom Stoppard once said that he’s always felt the worst way to change the world is to write a play. But it is because of Sybil that British politicians still identify themselves today as “One Nation Conservatives,” including recent prime ministers Boris Johnson (2019-2022), Theresa May (2016-2019) and David Cameron (2010-2016). Sybil, or The Two Nations argued that Britain had become divided into a nation of the rich and a nation of the poor, and the phrase “one nation” suggests those two nations should be somehow united, though it’s rarely clear just how, either in the novel or in the rhetoric Jones lays out that followed. Jones points out Disraeli never used the term “One Nation Conservative,” or endorsed the vague mix of social reform and institutional conservatism it has implied at least since 1924, when prime minister Stanley Baldwin used the term in a speech. Hence Disraeli’s legacy is built not so much on history as on a myth.
 
