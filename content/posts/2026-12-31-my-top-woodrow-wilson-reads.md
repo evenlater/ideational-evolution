@@ -4,7 +4,7 @@ date: 2026-12-31
 draft: false
 tags:
   - Wilson
-subtitle: From a 69-volume set of presidential papers to a trio of obscure plays. Here are the 25 quirkiest and most interesting books I've read about Woodrow Wilson this year.
+subtitle: From a 69-volume set of presidential papers to a trio of obscure plays, here are the 25 quirkiest and most interesting books I've read about Woodrow Wilson this year.
 lede: ''
 image: /img/IMG_4708.jpeg
 imageFit: contain
