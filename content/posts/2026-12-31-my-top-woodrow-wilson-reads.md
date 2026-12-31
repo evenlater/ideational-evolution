@@ -1,20 +1,21 @@
 ---
-title: 'My Top Woodrow Wilson Reads of 2026'
-subtitle: "From a 69-volume set of presidential papers to a trio of obscure plays. Here are the 25 quirkiest and most interesting books I've read about Woodrow Wilson this year."
+title: My Top Woodrow Wilson Reads of 2026
 date: 2026-12-31
 draft: false
 tags:
   - Wilson
+subtitle: From a 69-volume set of presidential papers to a trio of obscure plays. Here are the 25 quirkiest and most interesting books I've read about Woodrow Wilson this year.
 lede: ''
-image: '\img\wilson-papers.jpg'
-imageFit: 'contain'
+image: /img/IMG_4708.jpeg
+imageFit: contain
 imagePosition: ''
-homeImage: '\img\wilson-papers.jpg'
-homeImageFit: 'contain'
+homeImage: \img\wilson-papers.jpg
+homeImageFit: contain
 homeImagePosition: ''
 imageCredit: ''
 sources: []
 ---
+
 <style>
 .ranked{color:var(--ink);background:var(--page);font-size:19px;line-height:1.5;font-family:inherit;text-align:left;-webkit-text-size-adjust:100%}
 .ranked *{box-sizing:border-box;min-width:0}
