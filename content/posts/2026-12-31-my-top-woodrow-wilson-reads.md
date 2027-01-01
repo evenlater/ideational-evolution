@@ -12,7 +12,7 @@ imagePosition: ''
 homeImage: '/img/wilson-papers.png'
 homeImageFit: 'contain'
 homeImagePosition: ''
-imageCredit: 'Photo by Delmington Peregrine. He doesn’t need credit.'
+imageCredit: 'Photo by Delmington Peregrine.'
 sources: []
 ---
 
