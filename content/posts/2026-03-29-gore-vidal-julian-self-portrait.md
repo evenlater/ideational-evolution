@@ -9,6 +9,11 @@ subtitle: '"You cannot be both a politician and a writer," Vidal said. But that 
 lede: '"When the President''s got an embassy surrounded in Haiti, or a keyhole photograph of a heavy water reactor, or any of the fifty life-and-death matters that walk across his desk every day, I don''t know if he''s thinking about Immanuel Kant or not. I doubt it, but if he does, I am comforted at least in my certainty that he is doing his best to reach for all of it and not just the McNuggets." - Deputy Chief of Staff Joshua Lyman in "The West Wing" by Aaron Sorkin.'
 image: /img/IMG_3344.jpeg
 imageFit: contain
+imagePosition: ''
+homeImage: ''
+homeImageFit: ''
+homeImagePosition: ''
+imageCredit: ''
 sources: []
 ---
 
@@ -31,7 +36,7 @@ In this respect, _Julian_ resembles some of Disraeli's work. Vidal's book is nar
 > Yet it was disquieting to watch him become a stranger before one's eyes, and an
 > antipathetic one at that."
 
-Vidal must have known the feeling of fragmentation of self, making a conscious effort to avoid it even as he launched his political career. He tried to position himself as that rare political aspirant who never let himself fragment into multiple parts. "I say 80 percent of what I think, a hell of a lot more than any politician I know," Vidal told _The New York Times Review of Books_ when he ran for Congress in 1960.
+Vidal must have known the feeling of fragmentation of self, making a conscious effort to avoid it even as he launched his political career. He tried to position himself as that rare political aspirant who never let himself fragment into multiple parts. "I say 80 percent of what I think, a hell of a lot more than any politician I know," Vidal told _The New York Times_ when he ran for Congress in 1960.
 
 Vidal's truth-telling took aim specifically at religion, and he used _Julian_ as an opportunity to shoot pointed one-liners at Christianity. He'd also taken aim at religion in his prior novel _Messiah_ and other works. "Granted, no educated man can accept the idea of a Jewish rebel as god," his narrator Priscus says of Jesus Christ. On the Bible: "Even that book so embarrasses them that they must continually alter its meaning. For instance, nowhere does it say that Jesus was God," says the Pagan teacher Maximus. "Except in John," replies Julian, who quotes: 'And the Word was made flesh, and dwelt among us.' Maximus replies: "That is open to interpretation. What precisely was meant by 'Word'?" Later, the young emperor effectively attempts to restrain the ability of Christians to build an intellectual Christian scene, banning the teaching of the classics by Christians so as to curtail their ability to usurp the great achievements of Pagan societies, such as Homer and Plato. Perhaps Vidal saw a similar threat in Christian intellectuals like William F. Buckley, Jr., with whom he had an extended and very public televised feud later in the decade. In any case, the battleground over religion was contemporary and personal to Vidal.
 
