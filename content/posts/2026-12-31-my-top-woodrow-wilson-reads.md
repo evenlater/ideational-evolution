@@ -6,10 +6,10 @@ tags:
   - Wilson
 subtitle: From a 69-volume set of presidential papers to a trio of obscure plays, here are the 25 quirkiest and most interesting books I've read about Woodrow Wilson this year.
 lede: ''
-image: '\img\wilson-papers.jpg'
+image: '\img\wilson-papers.png'
 imageFit: 'contain'
 imagePosition: ''
-homeImage: '\img\wilson-papers.jpg'
+homeImage: '\img\wilson-papers.png'
 homeImageFit: 'contain'
 homeImagePosition: ''
 imageCredit: 'Photo by Delmington Peregrine. He doesn’t need credit.'
@@ -211,6 +211,5 @@ sources: []
     <div class="say"><p>So is this one. It is also a new acquisition.</p></div>
   </li>
 </ol>
-<p class="rest"><b>Not ranked:</b> Ely, Richard. &#34;Ground Under Our Feet: An Autobiography.&#34; New York: The MacMillan Company, 1938.; Link, Arthur S. and Catton, William B. &#34;American Epoch: A History of the United States Since 1900.&#34; New York: Alfred A. Knopf, 1955.</p>
 <p class="made"><a href="https://septimuscarr.com/shelf/yours/" target="_blank" rel="noopener">Made at septimuscarr.com/shelf/yours</a></p>
 </div><div class="edge f"></div></div>
