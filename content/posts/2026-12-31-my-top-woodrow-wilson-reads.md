@@ -6,13 +6,13 @@ tags:
   - Wilson
 subtitle: From a 69-volume set of presidential papers to a trio of obscure plays, here are the 25 quirkiest and most interesting books I've read about Woodrow Wilson this year.
 lede: ''
-image: '/img/wilson-papers.png'
-imageFit: 'contain'
+image: /img/wilson-papers.png
+imageFit: contain
 imagePosition: ''
-homeImage: '/img/wilson-papers.png'
-homeImageFit: 'contain'
+homeImage: /img/wilson-papers.png
+homeImageFit: contain
 homeImagePosition: ''
-imageCredit: 'Photo by Delmington Peregrine.'
+imageCredit: Photo by Delmington Peregrine.
 sources: []
 ---
 
@@ -187,7 +187,7 @@ sources: []
   </li>
   <li style="--c:#A5C9E0;--n:#10263A">
     <span class="no">21</span>
-    <div><h3 class="ti">Weil, Patrick. &#34;The Madman in the White House: Sigmund Freud, Ambassador Bullitt, and the Lost Psychobiography of Woodrow Wilson.&#34; Harvard University Press, 202</h3></div>
+    <div><h3 class="ti">Weil, Patrick. &#34;The Madman in the White House: Sigmund Freud, Ambassador Bullitt, and the Lost Psychobiography of Woodrow Wilson.&#34; Harvard University Press, 2023</h3></div>
     <span class="prize">Best book about a book</span>
     <div class="say"><p>In 2023, Patrick Weil reminded us about Freud&#39;s &#34;lost psychobiography&#34; of Wilson. Having delved deeply into Bullitt&#39;s personal files, he informed us about the play that appears at number two on this list, the inside story on Freud and Bullitt&#39;s belief that Wilson was latently homosexual, and why that did not fully make it into the psychobiography in every detail. A great recent read from Harvard University Press.</p></div>
   </li>
